@@ -1,0 +1,43 @@
+name: flutter_smart_trash
+description: "Smart Trash Classification App - ถ่ายภาพขยะแล้วจำแนกประเภท"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # State Management
+  flutter_bloc: ^8.1.6
+  equatable: ^2.0.5
+
+  # Network
+  dio: ^5.4.0
+
+  # Camera & Image
+  camera: ^0.11.0+2
+  image_picker: ^1.0.7
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Dependency Injection
+  get_it: ^7.6.7
+
+  # Utils
+  uuid: ^4.3.3
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
